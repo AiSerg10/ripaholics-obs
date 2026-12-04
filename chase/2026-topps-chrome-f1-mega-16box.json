@@ -1,0 +1,692 @@
+{
+  "name": "2026 Topps Chrome Formula 1 Mega (16 boxes)",
+  "label": "2026 Topps Chrome F1 Mega",
+  "league": "f1",
+  "note": "Constructor board keyed by abbreviation: MCL McLaren, MER Mercedes, RBR Red Bull, FER Ferrari, WIL Williams, RB Racing Bulls, AMR Aston Martin, HAA Haas, AUD Audi, ALP Alpine, CAD Cadillac, FLD Field (F2/F3/F1A/Legends). Serial runs are the ladder implied by Topps odds; Topps does not print runs on its odds sheet.",
+  "entries": [
+    {
+      "team": "MCL",
+      "player": "Lando Norris",
+      "card": "Chrome Autograph Checker Flag (CAC-LN) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "legend"
+    },
+    {
+      "team": "MER",
+      "player": "Kimi Antonelli",
+      "card": "Chrome Autograph Checker Flag (CAC-KA) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "RBR",
+      "player": "Max Verstappen",
+      "card": "Chrome Autograph Checker Flag (CAC-MV) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "legend"
+    },
+    {
+      "team": "FER",
+      "player": "Lewis Hamilton",
+      "card": "Chrome Autograph Checker Flag (CAC-LH) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "legend"
+    },
+    {
+      "team": "WIL",
+      "player": "Carlos Sainz",
+      "card": "Chrome Autograph Checker Flag (CAC-CS) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "RB",
+      "player": "Arvid Lindblad",
+      "card": "Chrome Autograph Checker Flag RC (CAC-AL) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "rookie"
+    },
+    {
+      "team": "AMR",
+      "player": "Fernando Alonso",
+      "card": "Chrome Autograph Checker Flag (CAC-FA) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "legend"
+    },
+    {
+      "team": "HAA",
+      "player": "Oliver Bearman",
+      "card": "Chrome Autograph Checker Flag (CAC-OB) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "AUD",
+      "player": "Nico Hulkenberg",
+      "card": "Chrome Autograph Checker Flag (CAC-NH) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "ALP",
+      "player": "Franco Colapinto",
+      "card": "Chrome Autograph Checker Flag (CAC-FC) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "CAD",
+      "player": "Sergio Perez",
+      "card": "Chrome Autograph Checker Flag (CAC-SP) · Gold /50 · Orange /25 · Black /10 · Red /5",
+      "format": "retail",
+      "tier": "star"
+    },
+    {
+      "team": "FLD",
+      "player": "Ayrton Senna",
+      "card": "Suit Up (SU-23) · Checker Flag Green /99 → SuperFractor",
+      "format": "retail",
+      "tier": "legend"
+    }
+  ],
+  "sheet": {
+    "MCL": [
+      {
+        "id": "mcl-1",
+        "tier": "legend",
+        "player": "Lando Norris",
+        "card": "Chrome Autograph Checker Flag (CAC-LN) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-2",
+        "tier": "star",
+        "player": "Oscar Piastri",
+        "card": "Chrome Autograph Checker Flag (CAC-OP) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-3",
+        "tier": "legend",
+        "player": "Lando Norris",
+        "card": "The Grail #1 (3×3 puzzle piece)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-4",
+        "tier": "star",
+        "player": "Oscar Piastri",
+        "card": "The Grail #7 (3×3 puzzle piece)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-5",
+        "tier": "legend",
+        "player": "Lando Norris",
+        "card": "Genesis (GEN-1)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-6",
+        "tier": "legend",
+        "player": "Lando Norris",
+        "card": "Chrome Anime (F1-1)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-7",
+        "tier": "star",
+        "player": "Oscar Piastri",
+        "card": "Chrome Anime (F1-2)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-8",
+        "tier": "legend",
+        "player": "Lando Norris",
+        "card": "Helmet Collection Image Variation (HC-1)",
+        "format": "retail"
+      },
+      {
+        "id": "mcl-9",
+        "tier": "star",
+        "player": "Oscar Piastri",
+        "card": "Helmet Collection Image Variation (HC-2)",
+        "format": "retail"
+      }
+    ],
+    "MER": [
+      {
+        "id": "mer-1",
+        "tier": "star",
+        "player": "Kimi Antonelli",
+        "card": "Chrome Autograph Checker Flag (CAC-KA) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "mer-2",
+        "tier": "star",
+        "player": "George Russell",
+        "card": "Chrome Autograph Checker Flag (CAC-GR) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "mer-3",
+        "tier": "legend",
+        "player": "Toto Wolff",
+        "card": "Chrome Autograph Checker Flag (CAC-TW)",
+        "format": "retail"
+      },
+      {
+        "id": "mer-4",
+        "tier": "star",
+        "player": "Kimi Antonelli",
+        "card": "Chrome Anime (F1-4)",
+        "format": "retail"
+      },
+      {
+        "id": "mer-5",
+        "tier": "star",
+        "player": "George Russell",
+        "card": "Chrome Anime (F1-3)",
+        "format": "retail"
+      },
+      {
+        "id": "mer-6",
+        "tier": "star",
+        "player": "George Russell",
+        "card": "Genesis (GEN-2)",
+        "format": "retail"
+      },
+      {
+        "id": "mer-7",
+        "tier": "star",
+        "player": "Kimi Antonelli",
+        "card": "Helmet Collection Image Variation (HC-4)",
+        "format": "retail"
+      }
+    ],
+    "RBR": [
+      {
+        "id": "rbr-1",
+        "tier": "legend",
+        "player": "Max Verstappen",
+        "card": "Chrome Autograph Checker Flag (CAC-MV) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-2",
+        "tier": "legend",
+        "player": "Max Verstappen",
+        "card": "The Grail #4 (3×3 puzzle piece)",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-3",
+        "tier": "legend",
+        "player": "Max Verstappen",
+        "card": "Genesis (GEN-3)",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-4",
+        "tier": "legend",
+        "player": "Max Verstappen",
+        "card": "Helmet Collection Image Variation (HC-5)",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-5",
+        "tier": "star",
+        "player": "Isack Hadjar",
+        "card": "Chrome Autograph Checker Flag (CAC-IH)",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-6",
+        "tier": "star",
+        "player": "Laurent Mekies",
+        "card": "Chrome Autograph Checker Flag (CAC-LM)",
+        "format": "retail"
+      },
+      {
+        "id": "rbr-7",
+        "tier": "star",
+        "player": "Hannah Schmitz",
+        "card": "Women of the Paddock (WOTP-1)",
+        "format": "retail"
+      }
+    ],
+    "FER": [
+      {
+        "id": "fer-1",
+        "tier": "legend",
+        "player": "Lewis Hamilton",
+        "card": "Chrome Autograph Checker Flag (CAC-LH) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "fer-2",
+        "tier": "star",
+        "player": "Charles Leclerc",
+        "card": "Chrome Autograph Checker Flag (CAC-CL) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "fer-3",
+        "tier": "legend",
+        "player": "Lewis Hamilton",
+        "card": "Genesis (GEN-4)",
+        "format": "retail"
+      },
+      {
+        "id": "fer-4",
+        "tier": "legend",
+        "player": "Lewis Hamilton",
+        "card": "Helmet Collection Image Variation (HC-8)",
+        "format": "retail"
+      },
+      {
+        "id": "fer-5",
+        "tier": "star",
+        "player": "Charles Leclerc",
+        "card": "Helmet Collection Image Variation (HC-7)",
+        "format": "retail"
+      },
+      {
+        "id": "fer-6",
+        "tier": "star",
+        "player": "Frédéric Vasseur",
+        "card": "Chrome Autograph Checker Flag (CAC-FV)",
+        "format": "retail"
+      }
+    ],
+    "WIL": [
+      {
+        "id": "wil-1",
+        "tier": "star",
+        "player": "Carlos Sainz",
+        "card": "Chrome Autograph Checker Flag (CAC-CS) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "wil-2",
+        "tier": "star",
+        "player": "Carlos Sainz",
+        "card": "Chrome Anime (F1-5)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-3",
+        "tier": "star",
+        "player": "Carlos Sainz",
+        "card": "Genesis (GEN-5)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-4",
+        "tier": "star",
+        "player": "Carlos Sainz",
+        "card": "Helmet Collection Image Variation (HC-10)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-5",
+        "tier": "star",
+        "player": "Alex Albon",
+        "card": "Chrome Autograph Checker Flag (CAC-AA)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-6",
+        "tier": "star",
+        "player": "Alex Albon",
+        "card": "Helmet Collection Image Variation (HC-9)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-7",
+        "tier": "star",
+        "player": "James Vowles",
+        "card": "Chrome Autograph Checker Flag (CAC-JVO)",
+        "format": "retail"
+      },
+      {
+        "id": "wil-8",
+        "tier": "star",
+        "player": "Jamie Chadwick",
+        "card": "Women of the Paddock (WOTP-6)",
+        "format": "retail"
+      }
+    ],
+    "RB": [
+      {
+        "id": "rb-1",
+        "tier": "rookie",
+        "player": "Arvid Lindblad",
+        "card": "Chrome Autograph Checker Flag RC (CAC-AL) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "rb-2",
+        "tier": "rookie",
+        "player": "Arvid Lindblad",
+        "card": "Futuro (FUT-1)",
+        "format": "retail"
+      },
+      {
+        "id": "rb-3",
+        "tier": "rookie",
+        "player": "Arvid Lindblad",
+        "card": "Chrome Anime (F1-6)",
+        "format": "retail"
+      },
+      {
+        "id": "rb-4",
+        "tier": "rookie",
+        "player": "Arvid Lindblad",
+        "card": "Genesis (GEN-6)",
+        "format": "retail"
+      },
+      {
+        "id": "rb-5",
+        "tier": "rookie",
+        "player": "Arvid Lindblad",
+        "card": "Base RC (#12) Checker Flag parallels",
+        "format": "retail"
+      },
+      {
+        "id": "rb-6",
+        "tier": "star",
+        "player": "Liam Lawson",
+        "card": "Chrome Autograph Checker Flag (CAC-LL)",
+        "format": "retail"
+      },
+      {
+        "id": "rb-7",
+        "tier": "star",
+        "player": "Alan Permane",
+        "card": "Chrome Autograph Checker Flag (CAC-APE)",
+        "format": "retail"
+      }
+    ],
+    "AMR": [
+      {
+        "id": "amr-1",
+        "tier": "legend",
+        "player": "Fernando Alonso",
+        "card": "Chrome Autograph Checker Flag (CAC-FA) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "amr-2",
+        "tier": "legend",
+        "player": "Fernando Alonso",
+        "card": "Chrome Anime (F1-7)",
+        "format": "retail"
+      },
+      {
+        "id": "amr-3",
+        "tier": "legend",
+        "player": "Fernando Alonso",
+        "card": "Genesis (GEN-7)",
+        "format": "retail"
+      },
+      {
+        "id": "amr-4",
+        "tier": "legend",
+        "player": "Adrian Newey",
+        "card": "Chrome Autograph Checker Flag (CAC-AN)",
+        "format": "retail"
+      },
+      {
+        "id": "amr-5",
+        "tier": "star",
+        "player": "Lance Stroll",
+        "card": "Chrome Autograph Checker Flag (CAC-LS)",
+        "format": "retail"
+      },
+      {
+        "id": "amr-6",
+        "tier": "star",
+        "player": "Jessica Hawkins",
+        "card": "Women of the Paddock (WOTP-4)",
+        "format": "retail"
+      }
+    ],
+    "HAA": [
+      {
+        "id": "haa-1",
+        "tier": "star",
+        "player": "Oliver Bearman",
+        "card": "Chrome Autograph Checker Flag (CAC-OB) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "haa-2",
+        "tier": "star",
+        "player": "Oliver Bearman",
+        "card": "Chrome Anime (F1-8)",
+        "format": "retail"
+      },
+      {
+        "id": "haa-3",
+        "tier": "star",
+        "player": "Oliver Bearman",
+        "card": "Genesis (GEN-8)",
+        "format": "retail"
+      },
+      {
+        "id": "haa-4",
+        "tier": "star",
+        "player": "Esteban Ocon",
+        "card": "Chrome Autograph Checker Flag (CAC-EO)",
+        "format": "retail"
+      },
+      {
+        "id": "haa-5",
+        "tier": "star",
+        "player": "Esteban Ocon",
+        "card": "Helmet Collection Image Variation (HC-16)",
+        "format": "retail"
+      },
+      {
+        "id": "haa-6",
+        "tier": "star",
+        "player": "Ayao Komatsu",
+        "card": "Chrome Autograph Checker Flag (CAC-AK)",
+        "format": "retail"
+      },
+      {
+        "id": "haa-7",
+        "tier": "star",
+        "player": "Laura Müller",
+        "card": "Women of the Paddock (WOTP-2)",
+        "format": "retail"
+      }
+    ],
+    "AUD": [
+      {
+        "id": "aud-1",
+        "tier": "star",
+        "player": "Nico Hulkenberg",
+        "card": "Chrome Autograph Checker Flag (CAC-NH) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "aud-2",
+        "tier": "star",
+        "player": "Gabriel Bortoleto",
+        "card": "Chrome Autograph Checker Flag (CAC-GB) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "aud-3",
+        "tier": "star",
+        "player": "Gabriel Bortoleto",
+        "card": "Genesis (GEN-9)",
+        "format": "retail"
+      },
+      {
+        "id": "aud-4",
+        "tier": "star",
+        "player": "Mattia Binotto",
+        "card": "Chrome Autograph Checker Flag (CAC-MBI)",
+        "format": "retail"
+      },
+      {
+        "id": "aud-5",
+        "tier": "star",
+        "player": "Nico Hulkenberg",
+        "card": "Base #17 Checker Flag parallels",
+        "format": "retail"
+      }
+    ],
+    "ALP": [
+      {
+        "id": "alp-1",
+        "tier": "star",
+        "player": "Franco Colapinto",
+        "card": "Chrome Autograph Checker Flag (CAC-FC) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "alp-2",
+        "tier": "star",
+        "player": "Franco Colapinto",
+        "card": "Chrome Anime (F1-9)",
+        "format": "retail"
+      },
+      {
+        "id": "alp-3",
+        "tier": "star",
+        "player": "Pierre Gasly",
+        "card": "Chrome Autograph Checker Flag (CAC-PG)",
+        "format": "retail"
+      },
+      {
+        "id": "alp-4",
+        "tier": "star",
+        "player": "Steve Nielsen",
+        "card": "Chrome Autograph Checker Flag (CAC-SN)",
+        "format": "retail"
+      },
+      {
+        "id": "alp-5",
+        "tier": "star",
+        "player": "Franco Colapinto",
+        "card": "Base #20 Checker Flag parallels",
+        "format": "retail"
+      }
+    ],
+    "CAD": [
+      {
+        "id": "cad-1",
+        "tier": "star",
+        "player": "Sergio Perez",
+        "card": "Chrome Autograph Checker Flag (CAC-SP) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "cad-2",
+        "tier": "star",
+        "player": "Valtteri Bottas",
+        "card": "Chrome Autograph Checker Flag (CAC-VB) · Gold /50 · Orange /25 · Black /10 · Red /5",
+        "format": "retail"
+      },
+      {
+        "id": "cad-3",
+        "tier": "star",
+        "player": "Valtteri Bottas",
+        "card": "Genesis (GEN-10)",
+        "format": "retail"
+      },
+      {
+        "id": "cad-4",
+        "tier": "star",
+        "player": "Graeme Lowdon",
+        "card": "Chrome Autograph Checker Flag (CAC-GL)",
+        "format": "retail"
+      },
+      {
+        "id": "cad-5",
+        "tier": "star",
+        "player": "Sergio Perez",
+        "card": "Base #21 Checker Flag parallels (new Cadillac team)",
+        "format": "retail"
+      }
+    ],
+    "FLD": [
+      {
+        "id": "fld-1",
+        "tier": "legend",
+        "player": "Ayrton Senna",
+        "card": "Suit Up (SU-23) · Checker Flag Green /99 → SuperFractor",
+        "format": "retail"
+      },
+      {
+        "id": "fld-2",
+        "tier": "legend",
+        "player": "Mika Häkkinen",
+        "card": "Suit Up (SU-24) · also Chrome Autograph (CAC-MH)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-3",
+        "tier": "legend",
+        "player": "Rubens Barrichello",
+        "card": "Suit Up (SU-25) · also Chrome Autograph (CAC-RBA)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-4",
+        "tier": "legend",
+        "player": "Kimi Räikkönen",
+        "card": "Home Straight (HS-23) · also Chrome Autograph (CAC-KR)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-5",
+        "tier": "legend",
+        "player": "Riccardo Patrese",
+        "card": "Home Straight (HS-24)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-6",
+        "tier": "legend",
+        "player": "David Coulthard",
+        "card": "Home Straight (HS-25) · also Chrome Autograph (CAC-DC)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-7",
+        "tier": "rookie",
+        "player": "Rafael Câmara",
+        "card": "Futuro (FUT-2) · also Chrome Autograph (CAC-RC)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-8",
+        "tier": "rookie",
+        "player": "Ugo Ugochukwu",
+        "card": "Futuro (FUT-3) · also Chrome Autograph (CAC-UU)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-9",
+        "tier": "rookie",
+        "player": "Kaylee Countryman",
+        "card": "Futuro (FUT-4) · Chrome Autograph 1st Logo (CAC-KC)",
+        "format": "retail"
+      },
+      {
+        "id": "fld-10",
+        "tier": "legend",
+        "player": "Juan Manuel Fangio",
+        "card": "Base legend (#153)",
+        "format": "retail"
+      }
+    ]
+  }
+}
